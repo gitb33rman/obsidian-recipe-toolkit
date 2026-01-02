@@ -1,0 +1,327 @@
+{
+  "Italian": {
+    "foundation_recipes": {
+      "Pasta - Basics": [
+        { "name": "Cacio e Pepe", "difficulty": 2, "importance": 5, "technique": "emulsification, pasta water use" },
+        { "name": "Carbonara", "difficulty": 3, "importance": 5, "technique": "tempering eggs, timing" },
+        { "name": "Amatriciana", "difficulty": 2, "importance": 4, "technique": "guanciale rendering, tomato sauce" },
+        { "name": "Aglio e Olio", "difficulty": 1, "importance": 4, "technique": "garlic infusion, emulsification" }
+      ],
+      "Pasta - Intermediate": [
+        { "name": "Bolognese", "difficulty": 3, "importance": 5, "technique": "ragù building, slow cooking" },
+        { "name": "Puttanesca", "difficulty": 2, "importance": 3, "technique": "bold flavors, anchovy use" },
+        { "name": "Pasta alla Norma", "difficulty": 2, "importance": 3, "technique": "eggplant preparation" }
+      ],
+      "Risotto": [
+        { "name": "Risotto alla Milanese", "difficulty": 3, "importance": 5, "technique": "risotto method, saffron use" },
+        { "name": "Risotto ai Funghi", "difficulty": 3, "importance": 4, "technique": "mushroom preparation, stock building" }
+      ],
+      "Mains": [
+        { "name": "Osso Buco", "difficulty": 4, "importance": 4, "technique": "braising, gremolata" },
+        { "name": "Chicken Parmigiana", "difficulty": 2, "importance": 3, "technique": "breading, layering" },
+        { "name": "Saltimbocca", "difficulty": 3, "importance": 3, "technique": "pan sauce, herb pairing" }
+      ],
+      "Antipasti & Sides": [
+        { "name": "Bruschetta", "difficulty": 1, "importance": 3, "technique": "bread toasting, tomato prep" },
+        { "name": "Caprese Salad", "difficulty": 1, "importance": 3, "technique": "ingredient quality focus" }
+      ],
+      "Desserts": [
+        { "name": "Tiramisu", "difficulty": 3, "importance": 5, "technique": "mascarpone handling, coffee soaking" },
+        { "name": "Panna Cotta", "difficulty": 2, "importance": 4, "technique": "gelatin use, custard" }
+      ]
+    },
+    "key_ingredients": ["Parmesan", "Pecorino Romano", "Pasta", "Tomato", "Olive Oil", "Basil", "Garlic", "Guanciale", "Pancetta"],
+    "key_techniques": ["pasta cooking al dente", "emulsification with pasta water", "risotto method", "braising", "ragù building"]
+  },
+  "Thai": {
+    "foundation_recipes": {
+      "Curries": [
+        { "name": "Green Curry", "difficulty": 3, "importance": 5, "technique": "curry paste making, coconut milk balance" },
+        { "name": "Red Curry", "difficulty": 3, "importance": 5, "technique": "paste making, heat control" },
+        { "name": "Massaman Curry", "difficulty": 3, "importance": 4, "technique": "spice toasting, peanut incorporation" },
+        { "name": "Panang Curry", "difficulty": 3, "importance": 3, "technique": "thick curry method" }
+      ],
+      "Soups": [
+        { "name": "Tom Yum", "difficulty": 2, "importance": 5, "technique": "sour-spicy balance, herb infusion" },
+        { "name": "Tom Kha Gai", "difficulty": 2, "importance": 4, "technique": "coconut soup, galangal use" }
+      ],
+      "Stir-fries & Noodles": [
+        { "name": "Pad Thai", "difficulty": 3, "importance": 5, "technique": "wok hei, tamarind balance, texture" },
+        { "name": "Pad See Ew", "difficulty": 2, "importance": 4, "technique": "wide noodle stir-fry, dark soy" },
+        { "name": "Drunken Noodles (Pad Kee Mao)", "difficulty": 3, "importance": 3, "technique": "high heat wok cooking" },
+        { "name": "Thai Basil Chicken (Pad Krapow)", "difficulty": 2, "importance": 4, "technique": "quick stir-fry, holy basil use" }
+      ],
+      "Salads": [
+        { "name": "Som Tam (Papaya Salad)", "difficulty": 2, "importance": 4, "technique": "mortar & pestle, flavor balance" },
+        { "name": "Larb", "difficulty": 2, "importance": 4, "technique": "toasted rice powder, herb balance" }
+      ],
+      "Rice & Sides": [
+        { "name": "Thai Fried Rice", "difficulty": 2, "importance": 3, "technique": "day-old rice stir-fry" }
+      ]
+    },
+    "key_ingredients": ["Fish Sauce", "Lime", "Lemongrass", "Galangal", "Thai Basil", "Coconut Milk", "Palm Sugar", "Thai Chilies", "Tamarind", "Kaffir Lime Leaves"],
+    "key_techniques": ["curry paste making", "flavor balance (sour-sweet-salty-spicy)", "wok cooking", "herb preparation", "mortar & pestle use"]
+  },
+  "Indian": {
+    "foundation_recipes": {
+      "Curries - North Indian": [
+        { "name": "Butter Chicken", "difficulty": 3, "importance": 5, "technique": "tandoori marinade, tomato cream base" },
+        { "name": "Chicken Tikka Masala", "difficulty": 3, "importance": 5, "technique": "tikka grilling, masala sauce" },
+        { "name": "Palak Paneer", "difficulty": 2, "importance": 4, "technique": "spinach blanching, paneer handling" },
+        { "name": "Dal Makhani", "difficulty": 3, "importance": 4, "technique": "lentil slow cooking, tempering" }
+      ],
+      "Curries - South Indian": [
+        { "name": "Madras Curry", "difficulty": 3, "importance": 4, "technique": "South Indian spice blend" },
+        { "name": "Kerala Fish Curry", "difficulty": 3, "importance": 3, "technique": "coconut curry, tamarind" }
+      ],
+      "Vegetarian": [
+        { "name": "Chana Masala", "difficulty": 2, "importance": 4, "technique": "chickpea cooking, spice layering" },
+        { "name": "Aloo Gobi", "difficulty": 2, "importance": 3, "technique": "dry curry method, turmeric use" },
+        { "name": "Baingan Bharta", "difficulty": 3, "importance": 3, "technique": "eggplant roasting, mashing" }
+      ],
+      "Rice & Biryani": [
+        { "name": "Chicken Biryani", "difficulty": 4, "importance": 5, "technique": "dum cooking, layering, rice-meat ratio" },
+        { "name": "Pulao", "difficulty": 2, "importance": 3, "technique": "aromatic rice cooking" }
+      ],
+      "Breads": [
+        { "name": "Naan", "difficulty": 3, "importance": 5, "technique": "yeast dough, high heat cooking" },
+        { "name": "Roti/Chapati", "difficulty": 2, "importance": 5, "technique": "whole wheat flatbread, puffing" },
+        { "name": "Paratha", "difficulty": 3, "importance": 4, "technique": "layered flatbread, folding" }
+      ],
+      "Sides & Condiments": [
+        { "name": "Raita", "difficulty": 1, "importance": 4, "technique": "yogurt tempering, cooling element" },
+        { "name": "Mango Chutney", "difficulty": 2, "importance": 3, "technique": "fruit preservation, spicing" }
+      ]
+    },
+    "key_ingredients": ["Cumin", "Coriander", "Turmeric", "Garam Masala", "Ginger", "Garlic", "Tomato", "Yogurt", "Ghee", "Paneer", "Lentils"],
+    "key_techniques": ["tempering (tadka)", "spice toasting", "onion-tomato base", "tandoori cooking", "dum cooking", "layering flavors"]
+  },
+  "Japanese": {
+    "foundation_recipes": {
+      "Ramen & Noodles": [
+        { "name": "Shoyu Ramen", "difficulty": 4, "importance": 5, "technique": "dashi making, tare, toppings" },
+        { "name": "Miso Ramen", "difficulty": 4, "importance": 4, "technique": "miso tare, rich broth" },
+        { "name": "Yakisoba", "difficulty": 2, "importance": 3, "technique": "stir-fried noodles, sauce" }
+      ],
+      "Rice Dishes": [
+        { "name": "Chicken Teriyaki", "difficulty": 2, "importance": 4, "technique": "teriyaki sauce, glazing" },
+        { "name": "Katsu Curry", "difficulty": 3, "importance": 4, "technique": "panko frying, Japanese curry" },
+        { "name": "Oyakodon", "difficulty": 2, "importance": 4, "technique": "donburi method, egg coating" },
+        { "name": "Gyudon", "difficulty": 2, "importance": 3, "technique": "beef simmering, sweet-savory balance" }
+      ],
+      "Sushi & Sashimi": [
+        { "name": "Sushi Rice", "difficulty": 3, "importance": 5, "technique": "rice seasoning, texture" },
+        { "name": "Maki Rolls", "difficulty": 3, "importance": 4, "technique": "rolling technique, nori handling" },
+        { "name": "Nigiri", "difficulty": 4, "importance": 4, "technique": "rice shaping, fish slicing" }
+      ],
+      "Fried & Grilled": [
+        { "name": "Tonkatsu", "difficulty": 3, "importance": 4, "technique": "panko breading, frying" },
+        { "name": "Tempura", "difficulty": 4, "importance": 5, "technique": "batter consistency, frying temperature" },
+        { "name": "Yakitori", "difficulty": 2, "importance": 3, "technique": "skewering, grilling, tare" }
+      ],
+      "Soups & Sides": [
+        { "name": "Miso Soup", "difficulty": 1, "importance": 5, "technique": "dashi, miso dissolving, timing" },
+        { "name": "Sunomono", "difficulty": 1, "importance": 3, "technique": "cucumber salad, vinegar balance" }
+      ]
+    },
+    "key_ingredients": ["Dashi", "Soy Sauce", "Mirin", "Sake", "Miso", "Rice Vinegar", "Nori", "Panko", "Ginger", "Wasabi"],
+    "key_techniques": ["dashi making", "umami building", "rice cooking", "tempura batter", "teriyaki glazing", "precise knife work"]
+  },
+  "Mexican": {
+    "foundation_recipes": {
+      "Tacos & Tortillas": [
+        { "name": "Carnitas", "difficulty": 3, "importance": 5, "technique": "pork braising, crisping" },
+        { "name": "Carne Asada", "difficulty": 2, "importance": 5, "technique": "marinade, grilling" },
+        { "name": "Al Pastor", "difficulty": 4, "importance": 4, "technique": "marinade, vertical spit cooking" },
+        { "name": "Fish Tacos", "difficulty": 2, "importance": 4, "technique": "crispy fish, crema" },
+        { "name": "Homemade Corn Tortillas", "difficulty": 3, "importance": 5, "technique": "masa handling, pressing" }
+      ],
+      "Sauces & Salsas": [
+        { "name": "Salsa Roja", "difficulty": 2, "importance": 5, "technique": "roasting, blending" },
+        { "name": "Salsa Verde", "difficulty": 2, "importance": 5, "technique": "tomatillo handling, balance" },
+        { "name": "Guacamole", "difficulty": 1, "importance": 5, "technique": "avocado selection, texture" },
+        { "name": "Mole Poblano", "difficulty": 5, "importance": 4, "technique": "complex spice blend, chocolate integration" }
+      ],
+      "Mains": [
+        { "name": "Enchiladas", "difficulty": 3, "importance": 4, "technique": "sauce making, rolling, baking" },
+        { "name": "Chiles Rellenos", "difficulty": 4, "importance": 4, "technique": "pepper roasting, stuffing" },
+        { "name": "Tamales", "difficulty": 4, "importance": 4, "technique": "masa preparation, steaming" }
+      ],
+      "Rice & Beans": [
+        { "name": "Mexican Rice", "difficulty": 2, "importance": 4, "technique": "toasting rice, tomato integration" },
+        { "name": "Refried Beans", "difficulty": 2, "importance": 4, "technique": "bean mashing, lard use" }
+      ],
+      "Soups & Stews": [
+        { "name": "Pozole", "difficulty": 3, "importance": 4, "technique": "hominy cooking, chile sauce" },
+        { "name": "Tortilla Soup", "difficulty": 2, "importance": 3, "technique": "layered toppings, crispy tortilla" }
+      ]
+    },
+    "key_ingredients": ["Chilies (Ancho, Chipotle, Jalapeño)", "Masa", "Tomatillos", "Cilantro", "Lime", "Cumin", "Mexican Oregano", "Avocado", "Queso Fresco"],
+    "key_techniques": ["chile roasting & rehydrating", "tortilla making", "salsa balance", "braising", "masa preparation", "layering flavors"]
+  },
+  "Chinese": {
+    "foundation_recipes": {
+      "Stir-fries": [
+        { "name": "Kung Pao Chicken", "difficulty": 3, "importance": 5, "technique": "velveting, wok hei, Sichuan peppercorns" },
+        { "name": "Mapo Tofu", "difficulty": 3, "importance": 5, "technique": "doubanjiang use, silken tofu handling" },
+        { "name": "Beef and Broccoli", "difficulty": 2, "importance": 4, "technique": "velveting beef, sauce coating" },
+        { "name": "Twice Cooked Pork", "difficulty": 3, "importance": 4, "technique": "pork belly preparation, fermented beans" }
+      ],
+      "Noodles": [
+        { "name": "Dan Dan Noodles", "difficulty": 2, "importance": 4, "technique": "Sichuan sauce, sesame paste" },
+        { "name": "Chow Mein", "difficulty": 2, "importance": 4, "technique": "noodle crisping, tossing" },
+        { "name": "Lo Mein", "difficulty": 2, "importance": 3, "technique": "soft noodle stir-fry" }
+      ],
+      "Dumplings & Dim Sum": [
+        { "name": "Pork Dumplings", "difficulty": 4, "importance": 5, "technique": "wrapper making, pleating, steaming" },
+        { "name": "Soup Dumplings (Xiao Long Bao)", "difficulty": 5, "importance": 4, "technique": "gelatin stock, delicate pleating" },
+        { "name": "Potstickers", "difficulty": 3, "importance": 4, "technique": "crispy-steamed method" }
+      ],
+      "Rice & Fried Rice": [
+        { "name": "Yangzhou Fried Rice", "difficulty": 2, "importance": 4, "technique": "egg coating rice, wok tossing" },
+        { "name": "Clay Pot Rice", "difficulty": 3, "importance": 3, "technique": "crispy bottom, layering" }
+      ],
+      "Braised & Steamed": [
+        { "name": "Red Braised Pork Belly (Hong Shao Rou)", "difficulty": 3, "importance": 5, "technique": "braising in soy-sugar, caramelization" },
+        { "name": "Steamed Fish", "difficulty": 2, "importance": 4, "technique": "gentle steaming, ginger-soy dressing" }
+      ],
+      "Soups": [
+        { "name": "Hot and Sour Soup", "difficulty": 2, "importance": 4, "technique": "vinegar-pepper balance, egg ribbons" },
+        { "name": "Wonton Soup", "difficulty": 3, "importance": 4, "technique": "wonton wrapping, clear broth" }
+      ]
+    },
+    "key_ingredients": ["Soy Sauce", "Shaoxing Wine", "Sesame Oil", "Ginger", "Garlic", "Scallions", "Sichuan Peppercorns", "Doubanjiang", "Oyster Sauce", "Black Vinegar"],
+    "key_techniques": ["wok hei (breath of wok)", "velveting meat", "stir-frying technique", "dumpling pleating", "red braising", "steaming"]
+  },
+  "Korean": {
+    "foundation_recipes": {
+      "BBQ & Grilled": [
+        { "name": "Bulgogi", "difficulty": 2, "importance": 5, "technique": "marinade balance, thin slicing" },
+        { "name": "Galbi (Short Ribs)", "difficulty": 3, "importance": 5, "technique": "rib preparation, sweet-savory marinade" },
+        { "name": "Samgyeopsal (Pork Belly)", "difficulty": 1, "importance": 4, "technique": "grilling, ssam wrapping" }
+      ],
+      "Stews & Soups": [
+        { "name": "Kimchi Jjigae", "difficulty": 2, "importance": 5, "technique": "fermented kimchi use, stew building" },
+        { "name": "Sundubu Jjigae (Soft Tofu Stew)", "difficulty": 2, "importance": 4, "technique": "silken tofu handling, gochugaru" },
+        { "name": "Doenjang Jjigae", "difficulty": 2, "importance": 4, "technique": "soybean paste use" },
+        { "name": "Seolleongtang", "difficulty": 4, "importance": 3, "technique": "bone broth, long simmering" }
+      ],
+      "Rice & Noodles": [
+        { "name": "Bibimbap", "difficulty": 3, "importance": 5, "technique": "component preparation, gochujang sauce, crispy rice" },
+        { "name": "Japchae", "difficulty": 3, "importance": 5, "technique": "glass noodle handling, vegetable julienne" },
+        { "name": "Kimbap", "difficulty": 3, "importance": 4, "technique": "rolling technique, rice seasoning" }
+      ],
+      "Fried & Pan-fried": [
+        { "name": "Korean Fried Chicken", "difficulty": 3, "importance": 5, "technique": "double frying, sauce glazing" },
+        { "name": "Pajeon (Scallion Pancake)", "difficulty": 2, "importance": 4, "technique": "pancake batter, crispy edges" }
+      ],
+      "Banchan & Fermented": [
+        { "name": "Kimchi (Napa Cabbage)", "difficulty": 4, "importance": 5, "technique": "salting, gochugaru paste, fermentation" },
+        { "name": "Oi Sobagi (Cucumber Kimchi)", "difficulty": 3, "importance": 3, "technique": "stuffed cucumber fermentation" }
+      ]
+    },
+    "key_ingredients": ["Gochugaru (Korean Chili Flakes)", "Gochujang (Chili Paste)", "Doenjang (Soybean Paste)", "Kimchi", "Sesame Oil", "Garlic", "Ginger", "Soy Sauce", "Rice Wine"],
+    "key_techniques": ["kimchi fermentation", "marinades", "banchan preparation", "ssam (wrapping)", "double frying", "stew layering"]
+  },
+  "Greek": {
+    "foundation_recipes": {
+      "Mains": [
+        { "name": "Moussaka", "difficulty": 4, "importance": 5, "technique": "eggplant layering, béchamel, baking" },
+        { "name": "Souvlaki", "difficulty": 2, "importance": 5, "technique": "marinade, skewering, grilling" },
+        { "name": "Pastitsio", "difficulty": 4, "importance": 4, "technique": "pasta bake, meat sauce, béchamel" },
+        { "name": "Lamb Kleftiko", "difficulty": 3, "importance": 4, "technique": "slow roasting, parchment cooking" }
+      ],
+      "Mezze & Appetizers": [
+        { "name": "Tzatziki", "difficulty": 1, "importance": 5, "technique": "cucumber prep, yogurt straining" },
+        { "name": "Hummus", "difficulty": 1, "importance": 4, "technique": "chickpea blending, tahini balance" },
+        { "name": "Dolmades", "difficulty": 3, "importance": 4, "technique": "grape leaf rolling, rice filling" },
+        { "name": "Spanakopita", "difficulty": 3, "importance": 5, "technique": "phyllo handling, spinach-feta filling" }
+      ],
+      "Salads": [
+        { "name": "Greek Salad (Horiatiki)", "difficulty": 1, "importance": 5, "technique": "ingredient quality, simple dressing" }
+      ],
+      "Seafood": [
+        { "name": "Grilled Octopus", "difficulty": 3, "importance": 3, "technique": "tenderizing, char" }
+      ]
+    },
+    "key_ingredients": ["Olive Oil", "Feta", "Lemon", "Oregano", "Lamb", "Eggplant", "Phyllo Dough", "Yogurt", "Garlic"],
+    "key_techniques": ["phyllo layering", "béchamel sauce", "grilling", "lemon-olive oil dressing", "slow braising"]
+  },
+  "Vietnamese": {
+    "foundation_recipes": {
+      "Soups & Noodles": [
+        { "name": "Pho", "difficulty": 4, "importance": 5, "technique": "bone broth, spice toasting, garnishes" },
+        { "name": "Bun Bo Hue", "difficulty": 4, "importance": 4, "technique": "lemongrass broth, chile oil" },
+        { "name": "Bun Cha", "difficulty": 3, "importance": 4, "technique": "grilled pork, dipping sauce, herb plate" }
+      ],
+      "Rice & Vermicelli": [
+        { "name": "Bun (Vermicelli Bowl)", "difficulty": 2, "importance": 4, "technique": "nuoc cham, fresh herbs, protein prep" },
+        { "name": "Com Tam (Broken Rice)", "difficulty": 2, "importance": 3, "technique": "grilled pork chop, fish sauce" }
+      ],
+      "Banh Mi & Sandwiches": [
+        { "name": "Banh Mi", "difficulty": 3, "importance": 5, "technique": "pickles, pâté, fresh herbs, bread toasting" }
+      ],
+      "Spring Rolls": [
+        { "name": "Fresh Spring Rolls (Goi Cuon)", "difficulty": 2, "importance": 4, "technique": "rice paper handling, rolling, peanut sauce" },
+        { "name": "Fried Spring Rolls (Cha Gio)", "difficulty": 3, "importance": 4, "technique": "filling prep, wrapper sealing, frying" }
+      ],
+      "Grilled & Stir-fried": [
+        { "name": "Caramelized Pork", "difficulty": 2, "importance": 4, "technique": "caramel sauce, fish sauce balance" },
+        { "name": "Shaking Beef (Bo Luc Lac)", "difficulty": 2, "importance": 3, "technique": "wok searing, butter finish" }
+      ]
+    },
+    "key_ingredients": ["Fish Sauce", "Rice Vinegar", "Lemongrass", "Cilantro", "Mint", "Thai Basil", "Lime", "Bird's Eye Chili", "Star Anise"],
+    "key_techniques": ["pho broth making", "nuoc cham (fish sauce dressing)", "herb plate assembly", "rice paper rolling", "pickle quick-making"]
+  },
+  "Persian": {
+    "foundation_recipes": {
+      "Rice": [
+        { "name": "Tahdig (Crispy Rice)", "difficulty": 3, "importance": 5, "technique": "rice steaming, crispy bottom creation" },
+        { "name": "Zereshk Polo (Barberry Rice)", "difficulty": 3, "importance": 4, "technique": "barberry soaking, saffron rice" },
+        { "name": "Sabzi Polo (Herb Rice)", "difficulty": 3, "importance": 4, "technique": "fresh herb integration" }
+      ],
+      "Stews (Khoresh)": [
+        { "name": "Ghormeh Sabzi", "difficulty": 4, "importance": 5, "technique": "herb sautéing, dried lime use, slow cooking" },
+        { "name": "Fesenjan", "difficulty": 4, "importance": 5, "technique": "walnut-pomegranate sauce, sweet-sour balance" },
+        { "name": "Gheymeh", "difficulty": 3, "importance": 4, "technique": "split pea cooking, dried lime, saffron" }
+      ],
+      "Kebabs": [
+        { "name": "Koobideh (Ground Meat Kebab)", "difficulty": 2, "importance": 5, "technique": "meat binding, skewering, grilling" },
+        { "name": "Joojeh Kebab (Chicken)", "difficulty": 2, "importance": 4, "technique": "saffron marinade, yogurt tenderizing" },
+        { "name": "Barg (Lamb/Beef)", "difficulty": 3, "importance": 4, "technique": "thin slicing, marinade, high heat" }
+      ],
+      "Appetizers & Sides": [
+        { "name": "Kashk-e Bademjan", "difficulty": 3, "importance": 4, "technique": "eggplant roasting, kashk use" },
+        { "name": "Mast-o-Khiar (Yogurt Cucumber)", "difficulty": 1, "importance": 3, "technique": "yogurt preparation, herb mixing" },
+        { "name": "Shirazi Salad", "difficulty": 1, "importance": 4, "technique": "fine dicing, lemon dressing" }
+      ]
+    },
+    "key_ingredients": ["Saffron", "Dried Lime (Limoo Omani)", "Barberries", "Pomegranate Molasses", "Fresh Herbs (Parsley, Cilantro, Fenugreek)", "Walnuts", "Kashk", "Rice"],
+    "key_techniques": ["tahdig making", "rice steaming method", "slow stewing", "saffron blooming", "sweet-sour balance"]
+  },
+  "South American": {
+    "foundation_recipes": {
+      "Argentinian": [
+        { "name": "Asado (Grilled Meat)", "difficulty": 2, "importance": 5, "technique": "grilling, chimichurri" },
+        { "name": "Empanadas", "difficulty": 3, "importance": 5, "technique": "dough making, filling, crimping" },
+        { "name": "Chimichurri", "difficulty": 1, "importance": 5, "technique": "herb chopping, oil balance" }
+      ],
+      "Brazilian": [
+        { "name": "Feijoada", "difficulty": 3, "importance": 5, "technique": "black bean stew, pork cuts" },
+        { "name": "Pão de Queijo", "difficulty": 2, "importance": 4, "technique": "tapioca flour, cheese bread" },
+        { "name": "Moqueca", "difficulty": 3, "importance": 4, "technique": "coconut fish stew, dendê oil" }
+      ],
+      "Peruvian": [
+        { "name": "Ceviche", "difficulty": 2, "importance": 5, "technique": "acid curing, leche de tigre" },
+        { "name": "Lomo Saltado", "difficulty": 2, "importance": 4, "technique": "stir-fry fusion, soy-Peruvian flavors" },
+        { "name": "Aji Verde", "difficulty": 1, "importance": 4, "technique": "Peruvian green sauce" }
+      ],
+      "Colombian": [
+        { "name": "Arepas", "difficulty": 2, "importance": 4, "technique": "corn masa, griddling" },
+        { "name": "Bandeja Paisa", "difficulty": 3, "importance": 3, "technique": "platter assembly, components" }
+      ]
+    },
+    "key_ingredients": ["Chimichurri Herbs", "Black Beans", "Tapioca Flour", "Aji Peppers", "Lime", "Cilantro", "Corn", "Yuca"],
+    "key_techniques": ["grilling over wood", "acid curing", "empanada crimping", "stew building", "chimichurri making"]
+  }
+}

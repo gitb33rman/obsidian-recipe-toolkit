@@ -1,0 +1,47 @@
+{
+  "name": "obsidian-recipe-toolkit",
+  "version": "1.0.0",
+  "description": "A comprehensive CLI toolkit for managing and exploring your recipe collection in Obsidian",
+  "main": "dist/cli.js",
+  "bin": {
+    "recipe-toolkit": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "dev": "ts-node src/cli.ts",
+    "lint": "ts-node src/cli.ts"
+  },
+  "keywords": [
+    "obsidian",
+    "recipe",
+    "cooking",
+    "linter",
+    "markdown",
+    "cuisine",
+    "validation",
+    "food",
+    "knowledge-management"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/obsidian-recipe-toolkit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/obsidian-recipe-toolkit/issues"
+  },
+  "homepage": "https://github.com/yourusername/obsidian-recipe-toolkit#readme",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "dotenv": "^17.2.3",
+    "glob": "^10.3.10",
+    "gray-matter": "^4.0.3"
+  }
+}
